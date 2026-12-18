@@ -116,6 +116,7 @@
           </div>
           <div class="tooltip-body" id="tooltipBody"></div>
           <div class="tooltip-sub" id="tooltipSub"></div>
+          <div class="tooltip-hint" id="tooltipHint"></div>
         </aside>
       </section>
     </main>
@@ -137,7 +138,24 @@
 
       <div class="bottom-spacer"></div>
 
-      <button class="plus-btn" id="logBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="logPopover" aria-label="Log progress">
+      <div class="tray-tools" role="group" aria-label="Tools">
+        <button class="tray-btn sound-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="Sound muted. Turn on sound." data-tip="sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 9.5h3.4L12 5.6v12.8L7.4 14.5H4z"/>
+            <path class="sound-wave" d="M15.4 9a4.4 4.4 0 0 1 0 6M17.9 6.6a8 8 0 0 1 0 10.8"/>
+            <path class="sound-slash" d="M4.5 4.5l15 15"/>
+          </svg>
+        </button>
+        <button class="tray-btn tale-btn" id="taleBtn" type="button" aria-label="Download your Tale of Valor card as a PNG" data-tip="tale">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M8 4.5h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-1h10V6.5H6a2 2 0 0 1 2-2z"/>
+            <path d="M8 9.5h7M8 13h4.5"/>
+          </svg>
+          <span class="tale-label">TALE</span>
+        </button>
+      </div>
+
+      <button class="plus-btn" id="logBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="logPopover" aria-keyshortcuts="N Plus" aria-label="Log progress" data-tip="log">
         <span class="plus-inner"><span class="plus-sign" aria-hidden="true">+</span></span>
       </button>
 
@@ -149,6 +167,22 @@
         <div class="popover-grid" id="popoverGrid"></div>
       </div>
     </footer>
+
+    <div class="ceremony-toast" id="ceremonyToast" aria-hidden="true">
+      <span class="toast-seal" aria-hidden="true">✦</span>
+      <div class="toast-copy">
+        <div class="toast-kicker" id="toastKicker"></div>
+        <div class="toast-title" id="toastTitle"></div>
+        <div class="toast-sub" id="toastSub"></div>
+      </div>
+    </div>
+
+    <div class="dawn-scroll" id="dawnScroll" aria-hidden="true">
+      <span class="dawn-star" aria-hidden="true">✦</span>
+      <div class="dawn-kicker">THE LEDGER TURNS</div>
+      <div class="dawn-title">A NEW DAY DAWNS</div>
+      <div class="dawn-sub">Yesterday’s deeds are sealed. Today begins anew.</div>
+    </div>
 
     <div class="fx-vignette" aria-hidden="true"></div>
     <div class="fx-grain" aria-hidden="true"></div>
