@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+
+# Working sources — not part of the published site
+assets/raw/
+tools/
